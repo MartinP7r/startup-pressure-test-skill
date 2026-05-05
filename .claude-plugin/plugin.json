@@ -1,0 +1,20 @@
+{
+  "name": "startup-pressure-test",
+  "version": "0.2.0",
+  "description": "Brutally pressure-test startup ideas before you waste time building the wrong thing. Returns a compact founder-style diagnosis: verdict, scorecard, core assumption, fatal flaws, problem reality, competition, first 10 customers, and a 2-week MVP plan.",
+  "author": {
+    "name": "Francesco Mistero"
+  },
+  "repository": "https://github.com/MartinP7r/startup-pressure-test-skill",
+  "homepage": "https://github.com/MartinP7r/startup-pressure-test-skill#readme",
+  "license": "MIT",
+  "keywords": [
+    "skill",
+    "startup",
+    "yc",
+    "mvp",
+    "validation",
+    "founder",
+    "pressure-test"
+  ]
+}

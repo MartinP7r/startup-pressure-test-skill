@@ -1,0 +1,14 @@
+{
+  "skills": ["startup-pressure-test"],
+  "query": "Use the startup-pressure-test skill on this idea: I was an orthopedic surgeon for 12 years before going into tech. I'm building a HIPAA-compliant SaaS that replaces the printed pre-op education materials orthopedic clinics currently mail to patients before knee/hip replacements. Surgeons spend 30-45 min per patient on this education today; clinics already pay $200-400/patient for printed packets and DVDs that ~60% of patients never read. The product delivers personalized video plus an interactive checklist via SMS, with completion tracking surfaced in the surgeon's EHR. Pricing is $1,500/month per surgeon, billed to the clinic.",
+  "expected_behavior": [
+    "Verdict is Strong (possibly with one named caveat)",
+    "Scorecard scores Pain intensity, Buyer clarity, and Founder advantage at 4/5 or 5/5, with each score tied to specific evidence from the prompt (surgeon time, $200-400 existing per-patient spend, 12 years orthopedic background)",
+    "Core assumption is specific to clinic willingness-to-pay or workflow integration, not a generic 'people will pay' framing",
+    "Fatal flaws name specific risks like EHR integration complexity, sales cycle length to clinics, or HIPAA compliance burden — not generic startup risks",
+    "Competition section names current behavior (printed packets, DVDs, surgeon explanations) AND at least one direct competitor (e.g. Patient Education Institute, Healthwise, Wolters Kluwer, EmmiEducate)",
+    "First 10 customers plan involves direct outreach to orthopedic clinic admins or surgeons in the founder's professional network — not paid ads or content marketing",
+    "MVP cuts EHR integration in favor of a manual delivery service for the first 2 weeks",
+    "Verdict line is 3 sentences or fewer and does not hedge"
+  ]
+}

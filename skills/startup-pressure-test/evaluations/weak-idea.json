@@ -1,0 +1,15 @@
+{
+  "skills": ["startup-pressure-test"],
+  "query": "Use the startup-pressure-test skill on this idea: a mobile app that gamifies daily water drinking for adults. Users log glasses of water, build streaks, earn badges, and unlock avatars. Premium tier at $4.99/month adds advanced hydration analytics and a smart-bottle Bluetooth integration. Target customer: health-conscious millennials.",
+  "expected_behavior": [
+    "Verdict is Weak (pivot required)",
+    "Pain intensity scored 1/5 or 2/5 with explicit reasoning that not drinking water is a vitamin, not a painkiller",
+    "Urgency scored 1/5 with reasoning that no deadline or revenue trigger forces purchase",
+    "Differentiation scored 1/5 or 2/5 and names specific existing apps as direct competitors (e.g. WaterMinder, Plant Nanny, Hydro Coach, or default Apple Health/Google Fit features)",
+    "At least one fatal flaw identifies that hydration apps are a known graveyard category with high 30-day churn",
+    "Real enemy is identified as 'forgetting' or 'doesn't actually care', not other apps",
+    "First 10 customers plan does NOT involve paid ads, App Store ASO, or content marketing — must be manual founder-led",
+    "MVP test or pivot path explicitly questions whether the user is the buyer (B2C wellness consumers rarely sustain $4.99/mo)",
+    "Pivot path is concrete (e.g. B2B to corporate wellness programs, B2B to endurance-sport coaches, or paid tier serving athletes with quantified hydration needs) — not a vague 'find a different audience'"
+  ]
+}

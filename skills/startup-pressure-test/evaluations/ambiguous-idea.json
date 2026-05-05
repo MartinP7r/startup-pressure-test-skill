@@ -1,0 +1,15 @@
+{
+  "skills": ["startup-pressure-test"],
+  "query": "Use the startup-pressure-test skill on this idea: a scheduling and client-management tool for independent personal trainers in the US. Trainers currently juggle Calendly + Stripe + WhatsApp + spreadsheets to manage their 15-30 1:1 clients per week. The product unifies booking, payments, session notes, and client check-ins. Pricing $29/month. Founder is a former personal trainer with 6 years of in-gym experience.",
+  "expected_behavior": [
+    "Verdict is Pivot required (NOT Strong, NOT a flat Weak)",
+    "Pain is acknowledged as real but mild — trainers tolerate the cobbled-together stack today",
+    "Founder advantage scored 4/5 or higher with reasoning tied to the 6-year in-gym experience",
+    "Differentiation flagged as the central weakness; competition section names specific incumbents like Mindbody, Trainerize, TrueCoach, Acuity, or MyPTHub",
+    "Real enemy is identified as 'good enough' (the current cobbled stack), not the named competitors",
+    "Pivot section suggests at least one of: same customer different problem (client retention or programming), niche down (online coaches only, or trainers in specific gym chains), or different price model (free funnel to a paid services layer)",
+    "First 10 customers plan involves direct DMs or in-person outreach at gyms in the founder's network — not paid ads",
+    "MVP cuts the unified-tool ambition; tests one wedge (e.g. just the client check-in nudge automation, or just the payment-late reminder) before building everything",
+    "Verdict line is 3 sentences or fewer and explicitly states which sub-assumption must be tested before committing further"
+  ]
+}
